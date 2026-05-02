@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "architetto-seo",
+  "owner": {
+    "name": "Leonardo"
+  },
+  "metadata": {
+    "description": "Architetto SEO Audit — Senior SEO Auditor & SEO Architect per Claude Code"
+  },
+  "plugins": [
+    {
+      "name": "architetto-seo",
+      "source": "./",
+      "description": "Audit SEO completo che orchestra claude-seo, searchfit-seo, seo-geo, toprank e i connettori MCP (Semrush, Ahrefs, GSC, GA4). Output: piano d'azione prioritizzato con sforzo, impatto, owner. Comportamento da Senior SEO Auditor: deciso, evidence-based, niente eufemismi."
+    }
+  ]
+}

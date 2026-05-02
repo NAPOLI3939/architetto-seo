@@ -1,0 +1,26 @@
+{
+  "skill_name": "architetto-seo-audit",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Mi serve un audit SEO completo di telegramitalia.it. È un sito di notizie/blog in italiano. Voglio sapere cosa non va, cosa fixare subito, e dove dobbiamo andare nei prossimi 90 giorni. Ho accesso a GSC ma non ho ancora collegato Semrush o Ahrefs nell'ambiente. Procedi.",
+      "expected_output": "Audit SEO strutturato secondo il template: Sommario Esecutivo, Metodologia (con dichiarazione delle limitazioni — niente Semrush/Ahrefs MCP), Diagnosi tecnica/contenuto/autorità/GEO, Matrice di priorità, Quick Wins, Roadmap 30/90/180 giorni, KPI. Tono deciso, raccomandazioni operative, owner per ogni intervento. Lo skill deve invocare almeno claude-seo:seo-technical, claude-seo:seo-content, claude-seo:seo-google (per GSC), e cross-checkare con almeno un secondo plugin (searchfit-seo o toprank).",
+      "files": [],
+      "assertions": []
+    },
+    {
+      "id": 2,
+      "prompt": "Audit di una singola pagina prodotto: https://example.com/scarpe-running-uomo-air-max — è una pagina e-commerce in italiano per il mercato IT. Voglio sapere come ottimizzarla per ranking + conversion. Includi anche snippet di schema markup pronti.",
+      "expected_output": "Audit single-page strutturato (output ultra-condensato del template): verdetto, top 5 issue con scheda completa, 3 quick wins, snippet schema Product/Offer/AggregateRating pronti da incollare. Lo skill deve usare claude-seo:seo-page o toprank:seo-page + claude-seo:seo-ecommerce (per il contesto e-commerce) + claude-seo:seo-schema (per JSON-LD). Tono deciso, niente vaghe 'considera di...'.",
+      "files": [],
+      "assertions": []
+    },
+    {
+      "id": 3,
+      "prompt": "Sono un dentista a Milano con sito multi-pagina (servizi, blog, contatti). Voglio capire perché non rankamo come nostri competitor 'studio dentistico milano'. Faccio anche pagine di servizio per zona (porta romana, navigli, isola). Audit completo focalizzato su SEO locale + competitor.",
+      "expected_output": "Audit SEO locale focalizzato: scoping (mercato Milano + IT), crawl + tecnico, ma con sezione 3.4 Locale dominante (GBP, NAP, recensioni, schema LocalBusiness, geo-grid). Competitor analysis con 3-5 studi dentistici milanesi. Roadmap con focus quick wins locali (GBP completion, recensioni, citation). Lo skill deve invocare claude-seo:seo-local + claude-seo:seo-maps + claude-seo:seo-competitor-pages e identificare la natura multi-location implicita (zone di Milano).",
+      "files": [],
+      "assertions": []
+    }
+  ]
+}

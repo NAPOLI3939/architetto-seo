@@ -1,0 +1,9 @@
+{
+  "name": "architetto-seo",
+  "version": "0.1.0",
+  "description": "Architetto SEO Audit — Senior SEO Auditor & SEO Architect che esegue audit SEO completi orchestrando claude-seo, searchfit-seo, seo-geo, toprank e i connettori MCP (Semrush, Ahrefs, GSC, GA4). Output: piano d'azione prioritizzato con sforzo, impatto, owner.",
+  "author": {
+    "name": "Leonardo",
+    "email": "leonardo07poda@gmail.com"
+  }
+}
